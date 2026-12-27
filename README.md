@@ -177,16 +177,10 @@ Overall, this room significantly improved my research and analysis skills and in
 
 Keep an eye on my github as well:
 
-## Original Source and Attribution
 
-Original Author: Jigit
-
-Original Documentation: https://medium.com/@Dzhigit/tryhackme-dunkle-materie-write-up-b37cbb0860c0
 
 ## Attribution
-
 A huge credit to Jigit for creating the original documentation featured in this repository!
-
-I have completed this learning path myself and am sharing these materials here as evidence of my course completion and to track my personal learning journey.
-
-Thanks for reading.
+I have completed this learning path myself and am sharing these materials here as evidence
+of my course completion and to track my personal learning journey.
+Thanks for reading 
